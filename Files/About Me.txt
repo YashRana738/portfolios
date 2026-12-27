@@ -1,19 +1,19 @@
 # Yash Rana
-Scholar, Developer & Security Researcher
-M.Tech Computer Science & Engineering (Data Science)
-Indian Institute of Information Technology (IIIT), Una
+Software & Security Engineer (SDE-2) | M.Tech CSE (Data Science) @ IIIT Una
 
 ## Contact & Profiles
 - Email: yashrana738@gmail.com
 - Mobile: +91 9882415383
 - GitHub: https://github.com/YashRana738
-- Roll No: 25MTCS017 (IIIT Una)
+- LinkedIn: https://www.linkedin.com/in/yash-rana-777ae/
+- Location: Relocating to Bengaluru (10-Day Notice, College NOC Ready) | Open to Remote
+
+## Experience
+- Software Development Engineer II (SDE-2) - TruckingWithAI (Sep 2026 - Present)
+  Multi-tenant US B2B SaaS backends on PostgreSQL (Neon, Supabase) & Vercel, LLM agent workflows, REST/webhook integrations, and automation pipelines.
+- Security Analyst (Open Source) - Viper Acoustics (Sep 2021 - Sep 2022)
+  Patched native driver command-injection root vulnerability in ViPER4AndroidFX and hardened APK signature checks.
 
 ## Academic Background
-- M.Tech in CSE (Data Science) — IIIT Una (2025 – 2027, Pursuing)
-- B.Tech in CSE (Specialization in AI & ML) — Chandigarh University (2020 – 2024, CGPA: 7.21/10.0)
-
-## Technical Interests
-- Android Internals & Binary Reverse Engineering: DEX/Smali bytecodes, native library analysis, kernel USB gadgets.
-- On-Device AI & Retrieval-Augmented Generation: Building offline, privacy-first RAG assistants with FAISS, LangChain, and quantized LLMs.
-- System Automation & Performance: Windows API automation and kernel-level USB virtualization.
+- M.Tech in CSE (Data Science) - IIIT Una (2025 - 2027, Pursuing)
+- B.Tech in CSE (AI & ML Specialization) - Chandigarh University (2020 - 2024, CGPA: 7.21/10.0)
