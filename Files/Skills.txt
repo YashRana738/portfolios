@@ -1,19 +1,17 @@
-# Technical Skills — Yash Rana
+# Technical Skills - Yash Rana
 
-## Programming & Scripting Languages
-- Python, C, C++, Java, Smali, Bash/Shell, PowerShell, JavaScript, SQL
+## Languages & Scripting
+- Python, TypeScript, JavaScript, SQL, C, C++, Java, Kotlin, Smali, Bash/Shell, PowerShell
 
 ## Security & Reverse Engineering
-- IDA Pro, APK Decompilation & Smali Bytecode Modification
-- Static & Dynamic Binary Analysis, Penetration Testing
-- Linux USB Gadget Subsystem & Android Kernel Internals
-- Application Hardening & Signature Verification
+- Application Security, APK Decompilation & Smali Patching, Static & Dynamic Binary Analysis
+- IDA Pro, Burp Suite, API & Webhook Auth Hardening, Row-Level Access Control, Splunk
+- Linux Kernel & ConfigFS USB Gadget Internals, KernelSU/Xposed, Qualcomm UEFI Firmware
 
-## AI, ML & Data Science
-- PyTorch, Hugging Face Transformers
-- LangChain, FAISS (Dense Vector Similarity Search)
-- Quantized On-Device Inference (GGUF, TinyLlama)
-- FastAPI, Retrieval-Augmented Generation (RAG) Architecture
+## AI, ML & LLM Systems
+- PyTorch, Hugging Face Transformers, Retrieval-Augmented Generation (RAG), FAISS, LangChain
+- Federated Learning, OpenAI / Claude / Gemini APIs, Agent Workflows, Quantized Local Inference
 
-## Systems & Infrastructure
-- Linux (AOSP, Ubuntu, Arch), Windows API, Git, Docker, Splunk
+## Backend, Data & Automation
+- FastAPI, PostgreSQL (Neon, Supabase), REST APIs & Webhooks, Vercel, Electron, React
+- n8n, GitHub Actions CI/CD, Docker, Git, Linux, Streamlit, Looker Studio, Power BI
