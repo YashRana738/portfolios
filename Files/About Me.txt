@@ -10,7 +10,7 @@ Software & Security Engineer (SDE-2) | M.Tech CSE (Data Science) @ IIIT Una
 
 ## Experience
 - Software Development Engineer II (SDE-2) - TruckingWithAI (Sep 2026 - Present)
-  Multi-tenant US B2B SaaS backends on PostgreSQL (Neon, Supabase) and Vercel, LLM agent workflows, REST and webhook integrations, and automation pipelines.
+  Node.js websites and multi-tenant SaaS apps for US clients on PostgreSQL (Neon, Supabase) and Vercel, LLM agent workflows, REST and webhook integrations, and automation pipelines.
 - Security Analyst (Open Source, Part-Time) - Viper Acoustics (Sep 2021 - Sep 2022)
   Patched a command-injection flaw in the ViPER4AndroidFX native audio driver that could give an attacker a root shell, and hardened APK signature checks.
 

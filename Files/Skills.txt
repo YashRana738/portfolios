@@ -13,5 +13,5 @@
 - Federated Learning, OpenAI / Claude / Gemini APIs, Agent Workflows, Quantized Local Inference
 
 ## Backend, Data & Automation
-- FastAPI, PostgreSQL (Neon, Supabase), REST APIs & Webhooks, Vercel, Electron, React
+- Node.js, FastAPI, PostgreSQL (Neon, Supabase), REST APIs & Webhooks, Vercel, Electron, React
 - n8n, GitHub Actions CI/CD, Docker, Git, Linux, Streamlit, Looker Studio, Power BI
