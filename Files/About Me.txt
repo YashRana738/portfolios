@@ -10,10 +10,17 @@ Software & Security Engineer (SDE-2) | M.Tech CSE (Data Science) @ IIIT Una
 
 ## Experience
 - Software Development Engineer II (SDE-2) - TruckingWithAI (Sep 2026 - Present)
-  Multi-tenant US B2B SaaS backends on PostgreSQL (Neon, Supabase) & Vercel, LLM agent workflows, REST/webhook integrations, and automation pipelines.
-- Security Analyst (Open Source) - Viper Acoustics (Sep 2021 - Sep 2022)
-  Patched native driver command-injection root vulnerability in ViPER4AndroidFX and hardened APK signature checks.
+  Multi-tenant US B2B SaaS backends on PostgreSQL (Neon, Supabase) and Vercel, LLM agent workflows, REST and webhook integrations, and automation pipelines.
+- Security Analyst (Open Source, Part-Time) - Viper Acoustics (Sep 2021 - Sep 2022)
+  Patched a command-injection flaw in the ViPER4AndroidFX native audio driver that could give an attacker a root shell, and hardened APK signature checks.
 
-## Academic Background
-- M.Tech in CSE (Data Science) - IIIT Una (2025 - 2027, Pursuing)
+## Education
+- M.Tech in CSE (Data Science) - IIIT Una (Aug 2025 - May 2027, Pursuing)
+- Cleared GATE (February 2025)
 - B.Tech in CSE (AI & ML Specialization) - Chandigarh University (2020 - 2024, CGPA: 7.21/10.0)
+
+## Certifications
+- Google Cybersecurity Professional Certificate (Coursera, Oct 2024)
+- Palo Alto Networks Cybersecurity Specialization (Coursera, Oct 2023)
+- NPTEL: Cyber Security and Privacy
+- NPTEL: The Joy of Computing using Python

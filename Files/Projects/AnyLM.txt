@@ -1,0 +1,13 @@
+# AnyLM
+Stack: Python, FastAPI, PyTorch, FAISS, LangChain, Hugging Face
+Category: Self-Hosted RAG Assistant
+Repository: https://github.com/YashRana738/AnyLM
+
+## Overview
+AnyLM answers questions from your own documents using a language model that runs on your machine.
+
+## Technical Details
+- Sources: PDF and DOCX uploads, crawled websites with a depth limit, and live sources refreshed on a schedule.
+- Retrieval: Documents are split into chunks, embedded and searched with FAISS.
+- Generation: A quantized TinyLlama model streams answers over Server-Sent Events (SSE).
+- Evaluation: Built-in scores for faithfulness, relevance, precision, recall and attribution.

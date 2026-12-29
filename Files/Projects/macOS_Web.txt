@@ -9,6 +9,6 @@ macOS Web is an immersive, high-fidelity browser-based simulation of macOS Sequo
 ## Key Engineering Highlights
 - State Architecture: Global window lifecycle, stage grouping, active focus, theme state, and audio/display levels managed via Zustand.
 - Physics & Interactions: Fluid drag-and-drop window positioning, snap boundaries, and spring physics orchestrated through Framer Motion.
-- Document Engine: In-browser multi-format reader rendering PDFs via native sandboxed viewers, DOCX documents via Mammoth.js, and XLSX tables via SheetJS.
+- Document Engine: In-browser multi-format reader rendering PDFs via PDF.js, DOCX documents via Mammoth.js, and XLSX tables via SheetJS.
 - Design System: Custom macOS design system with adaptive glassmorphism, dynamic blur filters, dark/light transitions, and genuine macOS iconography.
 - Interactive Terminal: Full custom zsh emulation supporting commands including neofetch, project inspection, dynamic app launch, and screen clearing.

@@ -1,12 +1,13 @@
 # PowerRate
-Stack: Batch, Windows API, System Automation
+Stack: Batch, Windows Task Scheduler
 Category: Display Refresh Rate Automation
 Repository: https://github.com/YashRana738/PowerRate
 
 ## Overview
-PowerRate is a system utility engineered for high-refresh-rate laptops (120Hz/144Hz/240Hz) running Windows. It dynamically alternates display refresh rates based on active power states.
+PowerRate is a Windows utility that changes a laptop's display refresh rate when the power source changes.
 
 ## Technical Details
-- Power State Listeners: Detects AC versus battery transitions using native Windows power events.
-- Display Automation: Automatically triggers display mode switches to 60Hz when unplugged to extend battery life, and restores native high refresh rates (144Hz+) when plugged back into AC.
-- Zero Overhead: Built with lightweight native scripting and system APIs without lingering background runtime bloat.
+- On AC power: Switches to the display's maximum refresh rate.
+- On battery: Switches to the minimum refresh rate to save power.
+- Triggers: Uses Windows Task Scheduler to react to power events.
+- Setup: Installs and uninstalls with simple batch scripts.

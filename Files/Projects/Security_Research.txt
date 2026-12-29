@@ -1,19 +1,12 @@
-# Security Research & Vulnerability Disclosures
+# Security Research
 Researcher: Yash Rana
-Affiliation: Indian Institute of Information Technology (IIIT) Una
 
-## Summary of Findings & Engagements
+## ViPER4AndroidFX Driver Hardening (Sep 2021 - Sep 2022)
+- Role: Security Analyst (Open Source, Part-Time), Viper Acoustics
+- Finding: A command-injection flaw in the compiled native audio driver library that could give an attacker a root shell on Android devices.
+- Fix: Patched the flaw, and hardened APK signature checks against bytecode tampering and resource changes.
+- Audit: Reviewed third-party native libraries with the core maintainers.
 
-### 1. Instagram Web Client Vulnerability (2024)
-- Domain: Web Application Security / API Security
-- Discovery: Identified and verified an exploitable client-side behavior on the Instagram web platform.
-- Status: Handled responsibly via platform security channels.
-
-### 2. Windows Subsystem Security Research (2024)
-- Domain: Operating System Security & Local API Surface
-- Focus: Investigated privilege escalation boundaries, undocumented API behavior, and process injection mitigations on Windows 11 subsystems.
-
-### 3. ViPER Acoustics Driver Hardening (2021 – 2022)
-- Domain: Android Root Security & Native Audio Drivers
-- Role: Security Researcher (Collaborative Project)
-- Scope: Conducted static and dynamic security assessments on the ViPER4Android FX driver package. Evaluated root escalation risks, hardened signature validation checks, and mitigated bytecode tampering vectors.
+## Federated Android Malware Detection (M.Tech Research, IIIT Una)
+- Goal: Train a malware classifier across many devices without collecting their raw data in one place.
+- Method: PyTorch model evaluated on KronoDroid traces recorded from real Android devices, with highly uneven data on each client.

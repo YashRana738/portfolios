@@ -2,22 +2,22 @@
   {
     "name": "About Me.txt",
     "type": "Text Document",
-    "date": "9/19/2026",
-    "size": "0.8 KB",
+    "date": "12/29/2026",
+    "size": "1.3 KB",
     "path": "Files/About Me.txt"
   },
   {
     "name": "README.txt",
     "type": "Text Document",
-    "date": "9/19/2026",
-    "size": "0.9 KB",
+    "date": "12/29/2026",
+    "size": "0.7 KB",
     "path": "Files/README.txt"
   },
   {
     "name": "Yash_Rana_Resume_1.pdf",
     "type": "PDF Document",
-    "date": "9/19/2026",
-    "size": "248.0 KB",
+    "date": "12/29/2026",
+    "size": "91.3 KB",
     "path": "Files/Yash_Rana_Resume_1.pdf"
   },
   {
@@ -58,11 +58,60 @@
     "path": "Files/Projects",
     "children": [
       {
-        "name": "AnyChat_Local_RAG.pptx",
-        "type": "PowerPoint Presentation",
-        "date": "4/8/2026",
-        "size": "1047.4 KB",
-        "path": "Files/Projects/AnyChat_Local_RAG.pptx"
+        "name": "AnyLM.txt",
+        "type": "Text Document",
+        "date": "12/29/2026",
+        "size": "0.7 KB",
+        "path": "Files/Projects/AnyLM.txt"
+      },
+      {
+        "name": "App_Patcher.txt",
+        "type": "Text Document",
+        "date": "12/29/2026",
+        "size": "0.8 KB",
+        "path": "Files/Projects/App_Patcher.txt"
+      },
+      {
+        "name": "DNS_Switcher.txt",
+        "type": "Text Document",
+        "date": "12/29/2026",
+        "size": "0.7 KB",
+        "path": "Files/Projects/DNS_Switcher.txt"
+      },
+      {
+        "name": "macOS_Web.txt",
+        "type": "Text Document",
+        "date": "12/29/2026",
+        "size": "1.1 KB",
+        "path": "Files/Projects/macOS_Web.txt"
+      },
+      {
+        "name": "MountDroid.txt",
+        "type": "Text Document",
+        "date": "12/29/2026",
+        "size": "0.6 KB",
+        "path": "Files/Projects/MountDroid.txt"
+      },
+      {
+        "name": "PowerRate.txt",
+        "type": "Text Document",
+        "date": "12/29/2026",
+        "size": "0.5 KB",
+        "path": "Files/Projects/PowerRate.txt"
+      },
+      {
+        "name": "Security_Research.txt",
+        "type": "Text Document",
+        "date": "12/29/2026",
+        "size": "0.8 KB",
+        "path": "Files/Projects/Security_Research.txt"
+      },
+      {
+        "name": "The_Secure_Club.txt",
+        "type": "Text Document",
+        "date": "12/29/2026",
+        "size": "0.6 KB",
+        "path": "Files/Projects/The_Secure_Club.txt"
       },
       {
         "name": "AnyChat_Local_RAG.pdf",
@@ -72,47 +121,19 @@
         "path": "Files/Projects/AnyChat_Local_RAG.pdf"
       },
       {
-        "name": "App_Patcher.txt",
-        "type": "Text Document",
-        "date": "9/19/2026",
-        "size": "0.9 KB",
-        "path": "Files/Projects/App_Patcher.txt"
-      },
-      {
-        "name": "MountDroid.txt",
-        "type": "Text Document",
-        "date": "9/19/2026",
-        "size": "0.9 KB",
-        "path": "Files/Projects/MountDroid.txt"
-      },
-      {
-        "name": "PowerRate.txt",
-        "type": "Text Document",
-        "date": "9/19/2026",
-        "size": "0.8 KB",
-        "path": "Files/Projects/PowerRate.txt"
-      },
-      {
-        "name": "Security_Research.txt",
-        "type": "Text Document",
-        "date": "9/19/2026",
-        "size": "1.0 KB",
-        "path": "Files/Projects/Security_Research.txt"
-      },
-      {
-        "name": "macOS_Web.txt",
-        "type": "Text Document",
-        "date": "9/19/2026",
-        "size": "1.1 KB",
-        "path": "Files/Projects/macOS_Web.txt"
+        "name": "AnyChat_Local_RAG.pptx",
+        "type": "PowerPoint Presentation",
+        "date": "4/8/2026",
+        "size": "1047.4 KB",
+        "path": "Files/Projects/AnyChat_Local_RAG.pptx"
       }
     ]
   },
   {
     "name": "Skills.txt",
     "type": "Text Document",
-    "date": "9/19/2026",
-    "size": "0.6 KB",
+    "date": "12/29/2026",
+    "size": "0.9 KB",
     "path": "Files/Skills.txt"
   }
 ]

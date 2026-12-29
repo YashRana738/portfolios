@@ -1,0 +1,13 @@
+# DNS Switcher
+Stack: TypeScript, Electron, PowerShell, Windows Registry, GitHub Actions
+Category: Windows Network Utility
+Repository: https://github.com/YashRana738/DNS-Switcher
+
+## Overview
+DNS Switcher is a Windows tray app that benchmarks DNS providers and applies the fastest one in a click.
+
+## Technical Details
+- Benchmarking: Compares 12 resolvers using ping latency with outliers trimmed, plus live query time.
+- Detection: Reads the Windows Registry to tell automatic (DHCP) DNS from manually set DNS.
+- Elevation: Relaunches as admin with a single Windows prompt, and only one copy runs at a time.
+- Releases: GitHub Actions packages builds for x64, ARM64 and x86.

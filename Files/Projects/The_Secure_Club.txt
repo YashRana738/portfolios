@@ -1,0 +1,13 @@
+# The Secure Club
+Stack: JavaScript (ES6), HTML5 Canvas
+Category: Security Awareness Game
+Repository: https://github.com/YashRana738/The-Secure-Club
+Play: https://yashrana738.github.io/The-Secure-Club/
+
+## Overview
+The Secure Club is a 2D browser game that teaches web security. A nightclub stands in for the app: the bouncer checks who you are, and the VIP guard checks what you are allowed to do.
+
+## Technical Details
+- Topics: Passwords, authentication, authorization, sessions, account takeover, phishing and MFA.
+- Perspectives: Play as a club member or as an attacker.
+- Build: No dependencies, with an automated test suite.

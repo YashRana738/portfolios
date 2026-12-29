@@ -2,8 +2,8 @@
 
 # macOS Web Portfolio
 
-**Interactive Personal Portfolio & Systems Research Environment**  
-*Crafted for Yash Rana — Systems Security Researcher & M.Tech Data Science Scholar at IIIT Una*
+**The portfolio of Yash Rana, Software Engineer (SDE-2)**  
+*SaaS backends, LLM agent workflows and Android security. M.Tech CSE (Data Science) at IIIT Una. Open to Bengaluru or remote.*
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-2ea44f?style=for-the-badge&logo=github)](https://yashrana738.github.io/portfolios/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
@@ -26,12 +26,11 @@
 
 ## 🧭 Overview
 
-An interactive, high-fidelity web operating system inspired by **macOS Sequoia**, designed to showcase research projects, engineering utilities, and academic background. 
+An interactive, high-fidelity web operating system inspired by **macOS Sequoia**, showing my projects, resume and experience. 
 
 Rather than a conventional static portfolio, this platform provides a tactile desktop workspace with multi-window management, persistent state orchestration, terminal emulation, native document reading, and system utilities.
 
 ### Key Architectural Pillars
-- **Zero Framework Slop**: Grounded directly in verified engineering systems, research publications, and real-world tools.
 - **In-Webpage Document Decoding**: Integrated Mozilla PDF.js engine rendering documents onto high-DPI HTML5 canvases without relying on native browser PDF plugins.
 - **Authentic macOS Aesthetics**: Native boot animation, lockscreen authentication, translucent frosted glass panels (`backdrop-filter: blur(60px)`), and a responsive 3-column desktop widget grid.
 - **Zero Native Backend Dependency**: 100% client-side, statically deployable to GitHub Pages with relative subpath routing.
@@ -73,10 +72,12 @@ Rather than a conventional static portfolio, this platform provides a tactile de
 
 | Project | Domain | Architecture / Highlights |
 | :--- | :--- | :--- |
-| [**AnyLM (Local RAG)**](https://github.com/YashRana738) | Edge AI / Vector Retrieval | Privacy-preserving on-device Retrieval-Augmented Generation assistant leveraging FAISS vector indexing, quantized local LLMs, and multi-document chunking. |
-| [**MountDroid**](https://github.com/YashRana738/MountDroid) | Linux USB Gadgets / Kernel | System utility utilizing the Linux USB Gadget API (`ConfigFS` / `g_mass_storage`) to emulate physical USB storage drives and boot live ISOs natively from Android devices. |
-| [**App-Patcher**](https://github.com/YashRana738) | Systems Security / Smali | Automated bytecode reverse engineering pipeline designed for DEX decompilation, AST bytecode analysis, Smali patching, and automated APK alignment and signing. |
-| [**PowerRate**](https://github.com/YashRana738/PowerRate) | Display Automation / Utilities | Windows background daemon automating dynamic display refresh rate switching based on power source and application focus to maximize battery efficiency. |
+| [**AnyLM**](https://github.com/YashRana738/AnyLM) | Applied AI | Self-hosted RAG assistant with FastAPI, FAISS search, a quantized local LLM, streamed answers and built-in evaluation scores. |
+| [**App-Patcher**](https://github.com/YashRana738/App-Patcher) | Android Security | Python pipeline that merges split APK bundles, patches Smali bytecode and the manifest, then signs the result (v1 to v4). |
+| [**DNS Switcher**](https://github.com/YashRana738/DNS-Switcher) | Windows / Electron | Tray app in TypeScript that benchmarks 12 DNS resolvers and applies the fastest in one click. |
+| [**The Secure Club**](https://github.com/YashRana738/The-Secure-Club) | Security Education | 2D browser game teaching authentication, authorization, sessions and MFA. [Play it](https://yashrana738.github.io/The-Secure-Club/). |
+| [**MountDroid**](https://github.com/YashRana738/MountDroid) | Linux USB Gadget | Shell script that lets a PC boot from an ISO stored on a rooted Android phone. |
+| [**PowerRate**](https://github.com/YashRana738/PowerRate) | Windows Automation | Switches the display refresh rate when a laptop moves between battery and AC power. |
 
 ---
 
@@ -125,9 +126,9 @@ portfolios/
 ├── 404.html                     # Custom macOS recovery redirect page
 ├── .nojekyll                    # Disables Jekyll processing for raw static assets
 ├── Files/                       # Virtual filesystem documents
-│   ├── About Me.txt             # Academic background summary
+│   ├── About Me.txt             # Experience, education and contact
 │   ├── README.txt               # In-system explorer guide
-│   ├── Yash_Rana_Resume_1.pdf   # Complete academic and research CV
+│   ├── Yash_Rana_Resume_1.pdf   # One-page resume
 │   └── Projects/                # Presentation slides and research docs
 └── assets/                      # Production application bundles & engines
     ├── index-v2.js              # Application bundle (Zustand store, macOS apps)
